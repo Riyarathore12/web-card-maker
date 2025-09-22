@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Card Maker</title>
+<link rel="stylesheet" href="styles.css">
+<!-- ✅ Correct way to load Interact.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Card Controls</h2>
+    <label>Card Title</label>
+    <input type="text" id="cardTitle" placeholder="Happy Birthday!">
+    <label>Message</label>
+    <textarea id="cardMessage" rows="3" placeholder="Wishing you all the best..."></textarea>
+    <label for="font-size">Font Size</label>
+    <input type="number" id="font-size" value="24" min="10" max="100">
+    <label>Background Color</label>
+    <input type="color" id="bgColor" value="#ffffff">
+    <label>Text Color</label>
+    <input type="color" id="textColor" value="#000000">
+    <label>Card Border</label>
+    <select id="borderStyle">
+        <option value="none">None</option>
+        <option value="5px solid #8e44ad">Purple Solid</option>
+        <option value="5px dashed #3498db">Blue Dashed</option>
+        <option value="5px dotted #e74c3c">Red Dotted</option>
+    </select>
+    <label>Upload Image</label>
+    <input type="file" id="uploadImage" accept="image/*">
+    <label>Add Shape</label>
+    <select id="addShape">
+        <option value="">Select Shape</option>
+        <option value="circle">Circle</option>
+        <option value="square">Square</option>
+        <option value="heart">Heart</option>
+        <option value="star">Star</option>
+    </select>
+    <button id="addShapeBtn">Add Shape</button>
+    <label>Add Flower Decoration</label>
+    <select id="addFlower">
+        <option value="">Select Decoration</option>
+        <option value="flower1">Flower 1 (1.png)</option>
+        <option value="flower2">Flower 2 (2.png)</option>
+        <option value="flower3">Flower 3 (3.png)</option>
+        <option value="flower4">Flower 4 (4.png)</option>
+    </select>
+  
+
+    <button id="addFlowerBtn">Add Flower</button>
+    <label>Background Design</label>
+    
+    <select id="bgDesign">
+        <option value="">None</option>
+        <option value="linear-gradient(to right, #ffecd2, #fcb69f)">Sunset</option>
+        <option value="linear-gradient(to right, #a1c4fd, #c2e9fb)">Blue Sky</option>
+        <option value="linear-gradient(to right, #fbc2eb, #a6c1ee)">Pink Violet</option>
+        <option value="url('/mnt/data/b0ed15da-f6f0-4b3b-8f50-6e12b2862ee8.png')">Custom Image</option>
+        
+        
+
+    </select>
+       <label>Download</label>
+<button id="downloadCard">Download Card</button>
+
+</div>
+
+<div class="card-container">
+    <div class="card" id="card">
+        <h1 id="title">Happy Birthday!</h1>
+        <p id="message">Wishing you all the best...</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
